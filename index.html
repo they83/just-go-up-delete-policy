@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account & Data Deletion - Just go up!</title>
+    <style>
+        :root {
+            --primary-color: #2563eb;
+            --primary-hover: #1d4ed8;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-color: #1e293b;
+            --text-muted: #64748b;
+            --border-color: #e2e8f0;
+            --accent-bg: #eff6ff;
+            --danger-color: #dc2626;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 24px 16px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 680px;
+            margin: 0 auto;
+            background-color: var(--card-bg);
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            padding: 32px 24px;
+            border: 1px solid var(--border-color);
+        }
+
+        header {
+            text-align: center;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 24px;
+            margin-bottom: 24px;
+        }
+
+        h1 {
+            font-size: 1.75rem;
+            margin: 0 0 8px 0;
+            color: var(--text-color);
+        }
+
+        .app-badge {
+            display: inline-block;
+            background-color: var(--accent-bg);
+            color: var(--primary-color);
+            font-weight: 600;
+            padding: 4px 12px;
+            border-radius: 16px;
+            font-size: 0.875rem;
+        }
+
+        h2 {
+            font-size: 1.25rem;
+            margin-top: 24px;
+            margin-bottom: 12px;
+            color: var(--text-color);
+        }
+
+        .steps-list {
+            padding-left: 20px;
+        }
+
+        .steps-list li {
+            margin-bottom: 8px;
+        }
+
+        .data-box {
+            background-color: #f1f5f9;
+            border-radius: 8px;
+            padding: 16px;
+            margin-top: 12px;
+            border-left: 4px solid var(--primary-color);
+        }
+
+        .data-box ul {
+            margin: 8px 0 0 0;
+            padding-left: 20px;
+        }
+
+        .contact-card {
+            background-color: var(--accent-bg);
+            border: 1px solid #bfdbfe;
+            border-radius: 8px;
+            padding: 16px;
+            margin-top: 16px;
+        }
+
+        footer {
+            margin-top: 32px;
+            text-align: center;
+            font-size: 0.875rem;
+            color: var(--text-muted);
+            border-top: 1px solid var(--border-color);
+            padding-top: 16px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <span class="app-badge">Just go up!</span>
+            <h1>Account & Data Deletion Request</h1>
+            <p style="color: var(--text-muted); margin: 0;">Developer: ToHero</p>
+        </header>
+
+        <section>
+            <p>If you have registered an account in the <strong>Just go up!</strong> mobile app, you have full control over your data. You can delete your account and associated personal data at any time directly through the app or by submitting an email request below.</p>
+        </section>
+
+        <section>
+            <h2>Option 1: Delete Account In-App (Recommended)</h2>
+            <p>You can request account deletion immediately inside the Android application:</p>
+            <ol class="steps-list">
+                <li>Open the <strong>Just go up!</strong> app on your Android device.</li>
+                <li>Go to the <strong>Profile / Climber Details</strong> screen.</li>
+                <li>Tap <strong>Delete account</strong>.</li>
+                <li>Enter your account credentials to re-authenticate and verify account ownership.</li>
+                <li>Confirm deletion. Your account credentials and personal data will be immediately deleted and disassociated from our servers.</li>
+            </ol>
+        </section>
+
+        <section>
+            <h2>Option 2: Delete Account via Email (If App is Uninstalled)</h2>
+            <p>If you no longer have the app installed or cannot access your account, you may request account deletion by emailing our support team:</p>
+            
+            <div class="contact-card">
+                <p style="margin: 0 0 8px 0;"><strong>Send an email request to:</strong></p>
+                <strong>Email:</strong> <a href="mailto:tomdefietsbom@gmail.com?subject=Account%20Deletion%20Request%20-%20Just%20go%20up!">tomdefietsbom@gmail.com</a><br>
+                <strong>Subject line:</strong> Account Deletion Request - Just go up!<br>
+                <strong>Required Details:</strong> Please send the email from the email address registered with your <em>Just go up!</em> account so we can verify identity before processing.
+            </div>
+            <p style="font-size: 0.875rem; color: var(--text-muted); margin-top: 8px;">
+                <em>Email requests are processed within 7 to 14 business days after identity verification.</em>
+            </p>
+        </section>
+
+        <section>
+            <h2>Data Retention and Deletion Scope</h2>
+            
+            <div class="data-box">
+                <strong style="color: var(--danger-color);">Data Deleted Upon Request:</strong>
+                <ul>
+                    <li>Account login credentials & Firebase Authentication profile (Email address, User ID)</li>
+                    <li>Personal Climber Profile and Settings</li>
+                    <li>Personal Bouldering/Climbing Sessions & Logged Climbs</li>
+                    <li>Personal Shoe Tracking Data and Route Notes</li>
+                </ul>
+            </div>
+
+            <div class="data-box" style="border-left-color: #64748b;">
+                <strong>Data Anonymized or Retained:</strong>
+                <ul>
+                    <li><strong>Community & Gym Data:</strong> Public route definitions or grade systems contributed to shared gyms remain intact for the community, but are permanently disassociated from your identity (anonymized).</li>
+                    <li><strong>Retention Period:</strong> In-app account deletion takes effect immediately. Email deletion requests are completed within 14 days of identity verification. No backup copies of deleted personal profile data are retained past 30 days.</li>
+                </ul>
+            </div>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 ToHero - Just go up!</p>
+        </footer>
+    </div>
+</body>
+</html>
